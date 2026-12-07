@@ -33,6 +33,7 @@ CAMAC modules will be supported in the future.
 #include        "scalerRecord.h"
 #include        "devScaler.h"
 #include        "iocsh.h"
+#include <epicsStdio.h>
 
 #ifndef vxWorks
 #define ERROR -1
