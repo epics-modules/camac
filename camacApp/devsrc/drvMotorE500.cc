@@ -33,6 +33,7 @@ volatile int drvE500Debug = 0;
 
 /* Local data required for every driver; see "motordrvComCode.h" */
 #include        "motordrvComCode.h"
+#include <epicsStdio.h>
 
 
 /*----------------functions-----------------*/
